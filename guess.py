@@ -1,23 +1,23 @@
 import random
 
-print("Καλωσήρθες στο 'Μάντεψε τον Αριθμό'!")
-print("Σκέφτομαι έναν αριθμό από το 1 έως το 100...")
+print("Welcome to the game find the number'!")
+print("Find the number I have in my mind from 1 - 50")
 
-secret = random.randint(1, 100)   # ο μυστικός αριθμός
+secret = random.randint(1, 50)   # ο μυστικός αριθμός
 
 # Επανάληψη μέχρι να βρεθεί ο σωστός αριθμός
 while True:
-    guess_text = input("Δώσε την εικασία σου: ")
+    guess_text = input("Give your number: ")
     
-    # Μετατροπή της εισόδου σε ακέραιο
+    # Μετατροπή  σε ακέραιο
     guess = int(guess_text)
 
     # Έλεγχος
     if guess == secret:
-        print("🎉 Μπράβο! Το βρήκες!")
+        print("🎉 BRAVO! You found it")
         break   # σταματάει το loop
     elif guess < secret:
-        print("🔼 Ο μυστικός αριθμός είναι μεγαλύτερος.")
+        print("🔼 The secret mumber is bigger.")
     else:
-        print("🔽 Ο μυστικός αριθμός είναι μικρότερος.")
+        print("🔽 The secret mumber is smaller.")
 
